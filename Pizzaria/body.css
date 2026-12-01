@@ -1,0 +1,199 @@
+body {
+    background-color: #f3eee6;
+    color: #292929;
+    font-family: Georgia, serif;
+}
+
+
+
+.menu {
+    background-color: #20202d;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #e9d9bd !important;
+    letter-spacing: 3px;
+    font-size: 23px;
+}
+
+.nav-link {
+    color: #eee6dc !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #c99b65 !important;
+}
+
+
+
+.banner {
+    height: 450px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1500");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+
+
+.secao {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.secao p {
+    line-height: 1.8;
+}
+
+
+
+.diferencial {
+    background-color: white;
+    padding: 30px 20px;
+    height: 100%;
+    border-bottom: 3px solid #a94435;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.diferencial h3,
+.diferencial h4 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.diferencial p {
+    line-height: 1.7;
+}
+
+
+
+.horario {
+    background-color: #e5dbcd;
+    padding: 45px 20px;
+}
+
+.horario h2 {
+    margin-bottom: 15px;
+}
+
+.horario p {
+    margin-bottom: 8px;
+}
+
+
+
+.card {
+    border: none;
+    box-shadow: 0 3px 10px #00000020;
+    background-color: white;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h5 {
+    color: #29202b;
+}
+
+.card h4 {
+    color: #a94435;
+    margin-bottom: 15px;
+}
+
+.card strong {
+    color: #a94435;
+    font-size: 19px;
+}
+
+.card-body p {
+    line-height: 1.7;
+}
+
+
+
+.btn-danger {
+    background-color: #a94435;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #813328;
+}
+
+
+
+img {
+    max-width: 100%;
+}
+
+
+
+.rodape {
+    background-color: #20202d;
+    color: #eee6dc;
+    text-align: center;
+    padding: 22px;
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    .banner {
+        height: 400px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+}
